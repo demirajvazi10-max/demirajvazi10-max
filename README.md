@@ -24,6 +24,8 @@ So I start from there: apps that work fully from the keyboard and with a screen 
 
 🌉 **[Ultra Bridge](https://github.com/demirajvazi10-max/Ultra-Bridge)** — which NVDA command matches which JAWS command, and back
 
+🫀 **[Ultra Talking Pulse](https://github.com/demirajvazi10-max/UltraTalkingPulse)** — pulse, breathing and heart rate variability from the phone camera, with spoken guidance into position and a guided breathing exercise (Android)
+
 **Everyday tools**
 
 🧹 **[Ultra Uninstaller](https://github.com/demirajvazi10-max/Ultra-Uninstaller)** — removes programs even when their own uninstaller doesn't work with a screen reader, plus disk and startup tools
