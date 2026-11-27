@@ -38,7 +38,7 @@ So I start from there: apps that work fully from the keyboard and with a screen 
 
 ⌨️ **[Ultra Keyboard](https://github.com/demirajvazi10-max/Ultra-Keyboard)** — accessible custom keyboard for Android
 
-Ultra Video Editor, Ultra iDevice and Ultra Uninstaller are also listed on AlternativeTo: [Ultra Video Editor](https://alternativeto.net/software/ultra-video-editor/about/), [Ultra iDevice](https://alternativeto.net/software/ultra-idevice/about/), [Ultra Uninstaller](https://alternativeto.net/software/ultra-uninstaller/about/).
+You can also find nine of these apps on AlternativeTo: [Ultra Video Editor](https://alternativeto.net/software/ultra-video-editor/about/), [Ultra Audio Editor](https://alternativeto.net/software/ultra-audio-editor/about/), [Ultra Studio](https://alternativeto.net/software/ultra-studio/about/), [Ultra Composer](https://alternativeto.net/software/ultra-composer/about/), [Ultra Captions](https://alternativeto.net/software/ultra-captions/about/), [Ultra Audio Description Maker](https://alternativeto.net/software/ultra-audio-description-maker/about/), [Ultra iDevice](https://alternativeto.net/software/ultra-idevice/about/), [Ultra Uninstaller](https://alternativeto.net/software/ultra-uninstaller/about/), [Ultra YouTube Downloader](https://alternativeto.net/software/ultra-youtube-downloader/about/).
 
 Together, these make up a growing family of apps — every one built to work equally well for blind and sighted users, with accessibility as the starting point rather than an add-on.
 
