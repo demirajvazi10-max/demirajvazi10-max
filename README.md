@@ -28,6 +28,8 @@ So I start from there: apps that work fully from the keyboard and with a screen 
 
 **Everyday tools**
 
+📱 **[Ultra iDevice](https://github.com/demirajvazi10-max/UltraIDevice)** — restore, update and manage an iPhone from Windows with the keyboard and a screen reader: an accessible alternative to 3uTools, with a built-in file manager
+
 🧹 **[Ultra Uninstaller](https://github.com/demirajvazi10-max/Ultra-Uninstaller)** — removes programs even when their own uninstaller doesn't work with a screen reader, plus disk and startup tools
 
 ⬇️ **[Ultra YouTube Downloader](https://github.com/demirajvazi10-max/ultraYoutubeDownloader)** — video and MP3 from YouTube, single videos or whole playlists
@@ -46,6 +48,22 @@ I also build websites, bots and apps to order — accessible from the first line
 - 📞 Phone: [+381 60 445 0245](tel:+381604450245) — also on [WhatsApp](https://wa.me/381604450245) and Viber
 - 💬 Telegram: [@Ajvazi91](https://t.me/Ajvazi91)
 
+#### Writing
+
+I write about building these apps on [DEV](https://dev.to/demirajvazi10max). A few to start with:
+
+- [Creative Tools That Start With the Keyboard: Why I Built My Own Video Editor](https://dev.to/demirajvazi10max/im-blind-i-built-a-professional-video-editor-heres-why-3681)
+- [My Video Editor Now Writes Audio Description for Your Videos](https://dev.to/demirajvazi10max/my-video-editor-now-writes-audio-description-for-your-videos-299c)
+- [20 Years with a Screen Reader: What Developers Still Get Wrong](https://dev.to/demirajvazi10max/20-years-with-a-screen-reader-what-developers-still-get-wrong-328e)
+- [Ultra Talking Pulse 2.0: HRV, Guided Breathing and an AI That Explains Your Numbers](https://dev.to/demirajvazi10max/ultra-talking-pulse-20-hrv-guided-breathing-and-an-ai-that-explains-your-numbers-489n)
+
 #### Support my work
 
-If accessible software matters to you, consider [sponsoring me on GitHub](https://github.com/sponsors/demirajvazi10-max) — every bit helps me keep building.
+Every app here is free and will stay free. If you'd like to help me keep building:
+
+- ☕ **[Ko-fi](https://ko-fi.com/ultracreativesuite)** — by card, no account needed. The easiest way from abroad.
+- 💖 **[GitHub Sponsors](https://github.com/sponsors/demirajvazi10-max)** — monthly or one-time, from $3.
+- 💳 **[PayPal](https://paypal.me/demirajvazi10)** — a one-time gift.
+- 🏦 **Bank transfer from Serbia** — Demir Ajvazi, account `265-0000006185877-28`, Raiffeisen banka, purpose *Donacija za Ultra programe*.
+
+Not able to donate? A ⭐ on a repository, or telling someone who could use one of these apps, helps just as much.
