@@ -16,7 +16,7 @@ So I start from there: apps that work fully from the keyboard and with a screen 
 
 🎬 **[Ultra Creative Suite](https://github.com/demirajvazi10-max/Ultra-Creative-suite)** — open-source creative software that works fully from the keyboard and with a screen reader: Ultra Video Editor, Ultra Audio Editor, Ultra Studio (photos), Ultra Composer (music), Ultra Record (multi-track recording), Ultra Captions (subtitles), Ultra Cast (screen recording) and Ultra Player (podcasts and audiobooks)
 
-🎙️ **[Ultra Audio Description Maker](https://github.com/demirajvazi10-max/Ultra-AudioDescription-Maker)** — adds audio description to any video: AI writes what happens on screen, you check it, a natural voice speaks each description at the exact moment of its action, like on Netflix. A Windows program, a browser extension for Edge and Chrome, and an Android app
+🎙️ **[Ultra Audio Description Maker](https://github.com/demirajvazi10-max/Ultra-AudioDescription-Maker)** — adds audio description to any video: AI writes what happens on screen, you check it, a natural voice speaks each description at the exact moment of its action, like on Netflix. A Windows program, a browser extension ([on Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/hbocjgambmmmpkidmnfdomckgnhohbke)), and an Android app
 
 **Seeing and understanding**
 
@@ -31,6 +31,8 @@ So I start from there: apps that work fully from the keyboard and with a screen 
 📱 **[Ultra iDevice](https://github.com/demirajvazi10-max/UltraIDevice)** — restore, update and manage an iPhone from Windows with the keyboard and a screen reader: an accessible alternative to 3uTools, with a built-in file manager
 
 🧹 **[Ultra Uninstaller](https://github.com/demirajvazi10-max/Ultra-Uninstaller)** — removes programs even when their own uninstaller doesn't work with a screen reader, plus disk and startup tools
+
+🔓 **[Ultra Captcha Helper](https://github.com/demirajvazi10-max/Ultra-Captcha-Helper)** — a browser extension that makes CAPTCHAs usable with a screen reader: renews the hCaptcha accessibility cookie by itself, describes picture challenges tile by tile so you choose with the keyboard, and reads letter CAPTCHAs aloud
 
 ⬇️ **[Ultra YouTube Downloader](https://github.com/demirajvazi10-max/ultraYoutubeDownloader)** — video and MP3 from YouTube, single videos or whole playlists
 
@@ -57,6 +59,7 @@ I write about building these apps on [DEV](https://dev.to/demirajvazi10max). A f
 - [Creative Tools That Start With the Keyboard: Why I Built My Own Video Editor](https://dev.to/demirajvazi10max/im-blind-i-built-a-professional-video-editor-heres-why-3681)
 - [My Video Editor Now Writes Audio Description for Your Videos](https://dev.to/demirajvazi10max/my-video-editor-now-writes-audio-description-for-your-videos-299c)
 - [20 Years with a Screen Reader: What Developers Still Get Wrong](https://dev.to/demirajvazi10max/20-years-with-a-screen-reader-what-developers-still-get-wrong-328e)
+- [My Audio Description Extension Is Now on Microsoft Edge Add-ons](https://dev.to/demirajvazi10max/my-audio-description-extension-is-now-on-microsoft-edge-add-ons-12ch)
 - [Ultra Talking Pulse 2.0: HRV, Guided Breathing and an AI That Explains Your Numbers](https://dev.to/demirajvazi10max/ultra-talking-pulse-20-hrv-guided-breathing-and-an-ai-that-explains-your-numbers-489n)
 
 #### Support my work
