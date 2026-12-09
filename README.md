@@ -6,11 +6,13 @@ I'm a software developer from Serbia. I studied English Language and Literature 
 
 #### Why I code
 
-My son turns two this November, and my wife writes children's songs. Making videos for her songs, I kept running into the same thing: so many genuinely useful apps are built for the mouse first, and keyboard and screen reader use comes last, if at all. It isn't hard to fix — it's just rarely the starting point.
+My son is two, and my wife writes children's songs. Making videos for her songs, I kept running into the same thing: so many genuinely useful apps are built for the mouse first, and keyboard and screen reader use comes last, if at all. It isn't hard to fix — it's just rarely the starting point.
 
 So I start from there: apps that work fully from the keyboard and with a screen reader, and are just as comfortable for sighted users with a mouse. Same features for everyone, no separate "accessible mode".
 
 #### What I'm working on
+
+🆕 **Latest: [Ultra Video Editor 3.0](https://github.com/demirajvazi10-max/Ultra-Creative-suite/releases)** — edit by voice ("play from the chorus", "cut", "move this clip to the chorus"), every exported video carries its own project so it opens again as a timeline, feel cuts and beats through a game controller, build a music video line by line from the lyrics, a check before publishing (subtitles, flashes, loudness, licences) and shared projects.
 
 **Creating**
 
