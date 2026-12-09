@@ -12,7 +12,9 @@ So I start from there: apps that work fully from the keyboard and with a screen 
 
 #### What I'm working on
 
+<!-- LATEST:START tag=Ultra-Creative-suite/video-v3.0.0 -->
 🆕 **Latest: [Ultra Video Editor 3.0](https://github.com/demirajvazi10-max/Ultra-Creative-suite/releases)** — edit by voice ("play from the chorus", "cut", "move this clip to the chorus"), every exported video carries its own project so it opens again as a timeline, feel cuts and beats through a game controller, build a music video line by line from the lyrics, a check before publishing (subtitles, flashes, loudness, licences) and shared projects.
+<!-- LATEST:END -->
 
 **Creating**
 
